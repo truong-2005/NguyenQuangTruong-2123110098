@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "jsx": "react-native",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "allowJs": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "types": ["react-native", "react-native-dotenv"],
+    "typeRoots": ["./@types", "./node_modules/@types"],
+    "paths": {
+      "@/*": ["*"],
+      "@env": ["./node_modules/react-native-dotenv"]
+    }
+  },
+  "include": [
+    "app",
+    "helpers",
+    "components",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts",
+    "@types/**/*.d.ts"
+  ],
+  "extends": "expo/tsconfig.base"
+}
